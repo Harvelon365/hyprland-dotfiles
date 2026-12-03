@@ -67,3 +67,27 @@ hl.window_rule({
 --     },
 --     float = true
 -- })
+
+-- UNITY FIXES --
+
+hl.window_rule({
+    match = {
+        class = "^(Unity.*)$",
+        title = "^(.*Color.*)|(Select.*)|(.*AddComponent.*)$"
+    },
+    float = true,
+    stay_focused = true,
+    min_size = { 1, 1 },
+    no_blur = true,
+})
+
+-- hl.on("window.open", function(w)
+--     if w.initial_title ~= "UnityEditor.ObjectSelector" and w.initial_title ~= "Color" and not w.class:find("Unity", 1, true) then return end
+
+--     hl.timer(function()
+--         local cur = hl.get_cursor_pos()
+--         local sz = w.size or {}
+--         local ww = sz.x or sz[1] or 600
+--         hl.dispatch(hl.dsp.window.move({ x = cur.x - ww, y = cur.y, window = w }))
+--     end, { timeout = 1, type = "oneshot" })
+-- end)
