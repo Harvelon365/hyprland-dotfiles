@@ -1,0 +1,96 @@
+.venv
+.idea
+.vscode
+.vs
+.gradle
+build
+model_cache
+
+// UNITY IGNORES
+
+.utmp/
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+*.log
+
+// Blender backups
+*.blend1
+*.blend1.meta
+
+// Memory captures
+/[Mm]emoryCaptures/
+
+// Recordings
+/[Rr]ecordings/
+
+// Asset Store Tools (optional)
+// /[Aa]ssets/AssetStoreTools*
+
+// JetBrains Rider
+/[Aa]ssets/Plugins/Editor/JetBrains*/
+*.DotSettings.user
+
+// Visual Studio
+.vs/
+
+// Gradle
+.gradle/
+
+// Solution/project files
+ExportedObj/
+.consulo/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+// Unity meta crash/debug
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+sysinfo.txt
+mono_crash.*
+
+// Builds
+*.apk
+*.aab
+*.unitypackage
+*.unitypackage.meta
+*.app
+
+// Crashlytics
+crashlytics-build.properties
+
+// TestRunner
+InitTestScene*.unity*
+
+// Addressables
+/ServerData/
+/[Aa]ssets/StreamingAssets/aa*/
+/[Aa]ssets/AddressableAssetsData/link.xml*/
+/[Aa]ssets/Addressables_Temp*/
+/[Aa]ssets/AddressableAssetsData/*/*.bin*
+
+// Visual Scripting
+/[Aa]ssets/Unity.VisualScripting.Generated/VisualScripting.Flow/UnitOptions.db
+/[Aa]ssets/Unity.VisualScripting.Generated/VisualScripting.Flow/UnitOptions.db.meta
+/[Aa]ssets/Unity.VisualScripting.Generated/VisualScripting.Core/Property Providers/
+/[Aa]ssets/Unity.VisualScripting.Generated/VisualScripting.Core/Property Providers.meta
+
+// Play mode test scenes
+/[Aa]ssets/[Ii]nit[Tt]est[Ss]cene*.unity*
