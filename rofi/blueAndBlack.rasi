@@ -1,0 +1,87 @@
+* {
+    background:      #000000FF;
+    foreground:      #C8C8C8FF;
+    border-color:    #1E90FFFF;
+    prompt:          #1E90FFFF;
+    placeholder:     #666666FF;
+    separator:       #C8C8C8FF;
+
+    alternate-background: #101010ff;
+
+    selected-background: #1E90FFFF;
+    selected-foreground: #000000FF;
+    
+    background-color: transparent;
+    text-color:      @foreground;
+}
+
+window {
+    transparency:    "real";
+    location:        center;
+    anchor:          center;
+    width:           750px;
+    
+    background-color: @background;
+    border:          2px;
+    border-color:    @border-color;
+    border-radius:   5px;
+    padding:         10px;
+}
+
+mainbox {
+    background-color: @background;
+    spacing:         10px;
+    padding:         5px;
+}
+
+inputbar {
+    spacing:         8px;
+    children:        [ prompt, entry ];
+}
+
+prompt {
+    background-color: inherit;
+    text-color:       @prompt;
+}
+
+entry {
+    background-color: inherit;
+    text-color:       @foreground;
+    placeholder:      "search...";
+    placeholder-color: @placeholder;
+}
+
+listview {
+    background-color: @background;
+    columns:         1;
+    lines:           11;
+    spacing:         0px;
+    padding:         5px 0px 0px 0px;
+    scrollbar:       false;
+    border: 2px dash 0px 0px;
+    border-color: @separator;
+}
+
+element {
+    background-color: @background;
+    padding:         2px;
+}
+
+element normal.normal {
+    background-color: @background;
+    text-color:       @foreground;
+}
+
+element alternate.normal {
+    background-color: @alternate-background;
+}
+
+element selected.normal {
+    background-color: @selected-background;
+    text-color:       @selected-foreground;
+}
+
+element-text {
+    background-color: inherit;
+    text-color:       inherit;
+}

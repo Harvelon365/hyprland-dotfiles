@@ -1,0 +1,6 @@
+@import "/usr/share/rofi/themes/solarized_alternate.rasi"
+@theme "blueAndBlack"
+
+configuration {
+    fixed-num-lines: false;
+}
