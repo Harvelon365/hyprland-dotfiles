@@ -1,0 +1,4 @@
+[Desktop Entry]
+Type=Application
+Name=Hyprconfig
+Exec=code /home/harvelon/.config/hypr/
