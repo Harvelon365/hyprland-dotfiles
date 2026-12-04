@@ -4,7 +4,7 @@
         "layer": "top",
         "position": "top",
         "height": 26,
-        "modules-left": ["custom/pacman", "cpu", "memory"],
+        "modules-left": ["custom/updates", "cpu", "memory", "custom/gpu-usage"],
         "modules-center": ["hyprland/workspaces"],
         "modules-right": ["tray", "battery", "clock"],
         "cpu": {
@@ -17,15 +17,20 @@
             "format": "{:%a %b %d   %H:%M}",
             "tooltip": false
         },
-        "custom/pacman": {
-            "format": "{icon}{0}",
+        "custom/updates": {
+            "format": "{}{icon}",
             "return-type": "json",
             "format-icons": {
-                "pending-updates": " ",
+                "has-updates": "  󰇚",
                 "updated": ""
             },
-            "exec-if": "which waybar-updates",
-            "exec": "waybar-updates -d"
+            "exec-if": "which waybar-module-pacman-updates",
+            "exec": "waybar-module-pacman-updates --interval-seconds 5 --network-interval-seconds 300 --no-zero-output"
+        },
+        "custom/gpu-usage": {
+            "format": "GPU: {}",
+            "exec": "gpu-usage-waybar",
+            "return-type": "json"
         }
     },
     {

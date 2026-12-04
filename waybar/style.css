@@ -72,7 +72,7 @@ window#waybar.hidden {
 #cpu,
 #memory,
 #tray,
-#custom-pacman,
+#custom-updates,
 #custom-gpu-usage,
 #custom-countdown {
     padding: 0 10px 0 0;
@@ -101,7 +101,7 @@ If workspaces is the rightmost module, omit right margin
     }
 }
 
-#custom-pacman {
+#custom-updates {
 	animation-timing-function: linear;
 	animation-iteration-count: infinite;
 	animation-direction: alternate;
