@@ -40,5 +40,5 @@ hl.bind("XF86AudioPrev", hl.dsp.exec_cmd("playerctl previous"))
 
 hl.bind(mainMod .. " + CTRL + R", hl.dsp.exec_cmd("killall waybar; " .. Waybar))
 
-hl.bind("XF86MonBrightnessUp", hl.dsp.exec_cmd("hyprlight i"))
-hl.bind("XF86MonBrightnessDown", hl.dsp.exec_cmd("hyprlight d"))
+hl.bind("XF86MonBrightnessUp", hl.dsp.exec_cmd(ScriptsHome .. "brightness.sh i"))
+hl.bind("XF86MonBrightnessDown", hl.dsp.exec_cmd(ScriptsHome .. "brightness.sh d"))
