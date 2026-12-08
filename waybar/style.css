@@ -41,7 +41,7 @@ window#waybar.hidden {
 }
 
 #workspaces button.urgent {
-    animation-name: blink;
+    animation-name: blink-red;
     animation-duration: 1s;
     animation-iteration-count: infinite;
     animation-direction: alternate;
@@ -51,8 +51,8 @@ window#waybar.hidden {
 }
 
 .modules-left {
-    margin-right: 10px;
-    padding-left: 10px;
+    padding-left: 5px;
+    padding-right: 5px;
     margin-left: 10px;
     background-color: #000000;
     border-bottom-left-radius: 5px;
@@ -60,8 +60,9 @@ window#waybar.hidden {
 }
 
 .modules-right {
+    padding-left: 5px;
+    padding-right: 5px;
     margin-right: 10px;
-    padding-left: 10px;
     background-color: #000000;
     border-bottom-left-radius: 5px;
     border-bottom-right-radius: 5px;
@@ -74,8 +75,8 @@ window#waybar.hidden {
 #tray,
 #custom-updates,
 #custom-gpu-usage,
-#custom-countdown {
-    padding: 0 10px 0 0;
+#custom-syncthing {
+    padding: 0 5px 0 5px;
     color: #ffffff;
 }
 
@@ -94,31 +95,40 @@ If workspaces is the rightmost module, omit right margin
     margin-right: 0;
 } */
 
-@keyframes blink {
+@keyframes blink-red {
     to {
         background-color: #d21404;
         color: #000000;
     }
 }
 
-#custom-updates {
-	animation-timing-function: linear;
-	animation-iteration-count: infinite;
-	animation-direction: alternate;
+@keyframes blink-blue {
+    to {
+        background-color: #1e90ff;
+        color: #000000;
+    }
 }
 
-/* #custom-pacman.pending-updates {
-	animation-name: blink;
-	animation-duration: 3s;
+@keyframes blink-green {
+    to {
+        background-color: #00c410;
+        color: #000000;
+    }
+}
+
+#custom-syncthing.disconnected {
+    animation-name: blink-red;
+    animation-duration: 1s;
     animation-iteration-count: infinite;
     animation-direction: alternate;
+    padding-right: 10px;
     border-bottom-left-radius: 5px;
     border-bottom-right-radius: 5px;
-} */
+}
 
-#custom-countdown.expired {
-    animation-name: blink;
-	animation-duration: 3s;
+#custom-syncthing.progress {
+    animation-name: blink-blue;
+    animation-duration: 1s;
     animation-iteration-count: infinite;
     animation-direction: alternate;
     border-bottom-left-radius: 5px;
@@ -131,6 +141,29 @@ tooltip {
     border: none;
 }
 
-#battery {
-    color: #ffffff;
+#battery.warning {
+    animation-name: blink-blue;
+    animation-duration: 1s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+    border-bottom-left-radius: 5px;
+    border-bottom-right-radius: 5px;
+}
+
+#battery.critical {
+    animation-name: blink-red;
+    animation-duration: 1s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+    border-bottom-left-radius: 5px;
+    border-bottom-right-radius: 5px;
+}
+
+#battery.charging {
+    animation-name: blink-green;
+    animation-duration: 1s;
+    animation-iteration-count: 2;
+    animation-direction: alternate;
+    border-bottom-left-radius: 5px;
+    border-bottom-right-radius: 5px;
 }

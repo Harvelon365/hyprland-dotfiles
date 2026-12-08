@@ -12,6 +12,7 @@ PowerMenu = "rofi -config ~/.config/hypr/rofi/config.rasi -show p -modi p:'~/.co
 CalcMenu = "rofi -config ~/.config/hypr/rofi/config.rasi -show calc -modi calc -no-show-match -no-sort"
 ScreenshotTool = "hyprshot -m region --freeze"
 Waybar = "waybar --config " .. os.getenv("HOME") .. "/.config/hypr/waybar/config.jsonc --style " .. os.getenv("HOME") .. "/.config/hypr/waybar/style.css"
+hl.env("PATH", os.getenv("HOME") .. "/.config/hypr/waybar/scripts:" .. os.getenv("PATH"))
 
 --- EXTERNAL MODULES ---
 

@@ -36,8 +36,6 @@ hl.bind("XF86AudioPause", hl.dsp.exec_cmd("playerctl play-pause"))
 hl.bind("XF86AudioNext", hl.dsp.exec_cmd("playerctl next"))
 hl.bind("XF86AudioPrev", hl.dsp.exec_cmd("playerctl previous"))
 
-hl.bind("CTRL + SHIFT + F11", hl.dsp.exec_cmd("dunstify -t 2000 -r 9993 \"$(" .. ScriptsHome .. "headset-toggle.sh)\""))
-
 --- MISC ---
 
 hl.bind(mainMod .. " + CTRL + R", hl.dsp.exec_cmd("killall waybar; " .. Waybar))
