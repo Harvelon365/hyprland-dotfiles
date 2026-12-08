@@ -27,7 +27,7 @@
         "layer": "top",
         "position": "top",
         "height": 26,
-        "modules-left": ["cpu", "memory", "custom/gpu-usage", "custom/countdown"],
+        "modules-left": ["cpu", "memory", "custom/gpu-usage", "custom/syncthing"],
         "modules-center": ["hyprland/workspaces"],
         "modules-right": ["clock"],
         "cpu": {
@@ -40,24 +40,23 @@
             "format": "{:%a %b %d   %H:%M}",
             "tooltip": false
         },
-        "custom/countdown":
-        {
-            "exec": "~/.config/waybar/scripts/countdown/countdown.sh",
-            "return-type": "json",
-            "format": "{}",
-            "interval": 3600,
-
-            /// To use tui on right click use something like this
-            ///  "on-click-right": "foot ~/.config/waybar/scripts/countdown/countdown.sh --show-tui",	
-
-            "on-click-right": "killall rofi || bash ~/.config/waybar/scripts/countdown/countdown.sh --show-rofi",
-            "on-scroll-up": "~/.config/waybar/scripts/countdown/countdown.sh --scroll-up",
-            "on-scroll-down": "~/.config/waybar/scripts/countdown/countdown.sh --scroll-down"
-        },
         "custom/gpu-usage": {
             "format": "GPU: {}",
             "exec": "gpu-usage-waybar",
             "return-type": "json"
-        }
+        },
+        "custom/syncthing": {
+		"format": "SYNC: {icon}{text}",
+		"format-icons": {
+			"progress": "   ",
+			// to hide module when done, remove this line
+			"done": "",
+			"disconnected": "",
+			"offline": ""
+		},
+		"return-type": "json",
+		"tooltip": true,
+		"exec": "waybar-syncthing --api-key PYMo2VJ93S5d76LFWGtdWvPFu3m6dnLJ"
+	    }
     }
 ]
